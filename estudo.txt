@@ -1,0 +1,7 @@
+C++
+Java
+Phyton
+HTML
+CSS
+PHP
+PostgreSQL

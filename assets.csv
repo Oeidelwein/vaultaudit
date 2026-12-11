@@ -1,0 +1,601 @@
+asset_id;owner_user_id;asset_name;asset_type;criticality;environment;secret_hint;rotation_days;last_rotated_at;created_at
+20001;10065;Inventário Secundário 001;API Key;Alta;Produção;Identificador demonstrativo 0001;180;2025-06-19;2025-05-20 00:00:00
+20002;10032;Backup Externo 002;Servidor SSH;Média;Homologação;Identificador demonstrativo 0002;60;2025-04-06;2025-09-12 00:00:00
+20003;10178;ERP Legado 003;Certificado SSL;Alta;Produção;Identificador demonstrativo 0003;180;2025-08-06;2025-02-10 00:00:00
+20004;10111;Pagamentos Interno 004;Banco de Dados;Alta;Produção;Identificador demonstrativo 0004;60;2025-06-01;2025-06-06 00:00:00
+20005;10115;Portal Externo 005;Certificado SSL;Alta;Produção;Identificador demonstrativo 0005;180;2025-06-30;2025-11-11 00:00:00
+20006;10112;Integração Principal 006;Servidor SSH;Crítica;Desenvolvimento;Identificador demonstrativo 0006;90;2025-07-06;2025-09-20 00:00:00
+20007;10192;Gateway Secundário 007;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0007;90;2025-01-18;2025-03-06 00:00:00
+20008;10018;Inventário Interno 008;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0008;30;2025-11-06;2025-03-20 00:00:00
+20009;10174;ERP Interno 009;Certificado SSL;Alta;Produção;Identificador demonstrativo 0009;120;2025-03-12;2025-09-29 00:00:00
+20010;10094;ERP Interno 010;Certificado SSL;Alta;Produção;Identificador demonstrativo 0010;30;2025-04-06;2025-09-13 00:00:00
+20011;10133;Pagamentos Principal 011;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0011;180;2025-08-17;2025-04-20 00:00:00
+20012;10157;Documentos Externo 012;Servidor SSH;Alta;Produção;Identificador demonstrativo 0012;30;2025-08-20;2025-03-30 00:00:00
+20013;10183;Financeiro Interno 013;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0013;30;2025-10-09;2025-10-05 00:00:00
+20014;10075;Analytics Secundário 014;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0014;180;2025-03-31;2025-07-05 00:00:00
+20015;10131;Financeiro Secundário 015;Banco de Dados;Média;Produção;Identificador demonstrativo 0015;90;2025-01-14;2025-07-04 00:00:00
+20016;10142;Monitoramento Legado 016;Servidor SSH;Crítica;Produção;Identificador demonstrativo 0016;30;2025-06-08;2025-07-23 00:00:00
+20017;10184;Pagamentos Externo 017;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0017;30;2025-03-06;2025-06-12 00:00:00
+20018;10165;Monitoramento Externo 018;API Key;Média;Homologação;Identificador demonstrativo 0018;45;2025-10-10;2025-11-24 00:00:00
+20019;10151;Inventário Secundário 019;Banco de Dados;Alta;Produção;Identificador demonstrativo 0019;30;2025-09-23;2025-03-20 00:00:00
+20020;10078;Portal Interno 020;Banco de Dados;Baixa;Produção;Identificador demonstrativo 0020;60;2025-09-23;2025-05-26 00:00:00
+20021;10021;Autenticação Legado 021;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0021;60;2025-11-11;2025-10-01 00:00:00
+20022;10024;Clientes Legado 022;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0022;120;2025-11-06;2025-06-22 00:00:00
+20023;10145;Analytics Principal 023;API Key;Crítica;Desenvolvimento;Identificador demonstrativo 0023;120;2025-05-16;2025-04-18 00:00:00
+20024;10197;Clientes Principal 024;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0024;120;2025-05-29;2025-11-25 00:00:00
+20025;10078;Autenticação Externo 025;Certificado SSL;Alta;Produção;Identificador demonstrativo 0025;180;2025-01-31;2025-03-22 00:00:00
+20026;10113;Monitoramento Externo 026;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0026;45;2025-06-10;2025-06-13 00:00:00
+20027;10188;Backup Secundário 027;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0027;120;2025-02-24;2025-06-13 00:00:00
+20028;10062;Financeiro Interno 028;Certificado SSL;Alta;Produção;Identificador demonstrativo 0028;30;2025-01-26;2025-05-29 00:00:00
+20029;10099;Autenticação Secundário 029;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0029;180;2025-06-10;2025-04-08 00:00:00
+20030;10196;Monitoramento Legado 030;Banco de Dados;Média;Homologação;Identificador demonstrativo 0030;90;2025-01-12;2025-02-16 00:00:00
+20031;10101;Autenticação Secundário 031;Certificado SSL;Média;Produção;Identificador demonstrativo 0031;30;2025-05-25;2025-09-11 00:00:00
+20032;10153;Relatórios Legado 032;Certificado SSL;Crítica;Produção;Identificador demonstrativo 0032;90;2025-03-10;2025-05-16 00:00:00
+20033;10187;Inventário Externo 033;Servidor SSH;Alta;Homologação;Identificador demonstrativo 0033;30;2025-10-19;2025-10-15 00:00:00
+20034;10050;Pagamentos Interno 034;Servidor SSH;Crítica;Desenvolvimento;Identificador demonstrativo 0034;90;2025-10-09;2025-05-24 00:00:00
+20035;10160;Portal Principal 035;API Key;Alta;Homologação;Identificador demonstrativo 0035;120;2025-07-07;2025-03-15 00:00:00
+20036;10051;Pagamentos Principal 036;Certificado SSL;Crítica;Produção;Identificador demonstrativo 0036;180;2025-06-20;2025-08-31 00:00:00
+20037;10133;Portal Legado 037;Certificado SSL;Baixa;Produção;Identificador demonstrativo 0037;60;2025-11-10;2025-06-13 00:00:00
+20038;10042;Clientes Interno 038;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0038;120;2025-09-30;2025-09-08 00:00:00
+20039;10182;Monitoramento Principal 039;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0039;30;2025-08-02;2025-10-26 00:00:00
+20040;10079;Clientes Externo 040;API Key;Alta;Desenvolvimento;Identificador demonstrativo 0040;120;2025-10-23;2025-04-27 00:00:00
+20041;10185;Clientes Externo 041;API Key;Alta;Desenvolvimento;Identificador demonstrativo 0041;180;2025-11-14;2025-07-14 00:00:00
+20042;10038;Gateway Legado 042;Banco de Dados;Baixa;Produção;Identificador demonstrativo 0042;45;2025-01-10;2025-08-14 00:00:00
+20043;10081;Portal Externo 043;Certificado SSL;Média;Homologação;Identificador demonstrativo 0043;120;2025-11-10;2025-08-30 00:00:00
+20044;10189;Documentos Secundário 044;API Key;Média;Desenvolvimento;Identificador demonstrativo 0044;60;2025-09-02;2025-09-27 00:00:00
+20045;10097;Portal Externo 045;Servidor SSH;Baixa;Homologação;Identificador demonstrativo 0045;120;2025-07-01;2025-11-26 00:00:00
+20046;10178;Clientes Externo 046;Servidor SSH;Alta;Produção;Identificador demonstrativo 0046;60;2025-10-13;2025-06-02 00:00:00
+20047;10058;Inventário Interno 047;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0047;180;2025-09-08;2025-06-12 00:00:00
+20048;10123;Pagamentos Interno 048;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0048;180;2025-10-06;2025-07-14 00:00:00
+20049;10102;Inventário Secundário 049;Servidor SSH;Alta;Homologação;Identificador demonstrativo 0049;180;2025-02-10;2025-06-27 00:00:00
+20050;10114;Documentos Externo 050;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0050;60;2025-10-15;2025-05-20 00:00:00
+20051;10036;Clientes Legado 051;API Key;Alta;Produção;Identificador demonstrativo 0051;180;2025-09-29;2025-04-26 00:00:00
+20052;10164;Gateway Principal 052;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0052;90;2025-02-21;2025-03-12 00:00:00
+20053;10002;Backup Externo 053;Banco de Dados;Média;Produção;Identificador demonstrativo 0053;60;2025-06-14;2025-05-27 00:00:00
+20054;10166;Inventário Principal 054;API Key;Média;Produção;Identificador demonstrativo 0054;120;2025-01-20;2025-03-31 00:00:00
+20055;10107;Gateway Externo 055;Banco de Dados;Média;Produção;Identificador demonstrativo 0055;180;2025-05-29;2025-01-20 00:00:00
+20056;10003;Clientes Legado 056;Servidor SSH;Crítica;Homologação;Identificador demonstrativo 0056;60;2025-08-21;2025-11-25 00:00:00
+20057;10140;Portal Legado 057;Certificado SSL;Média;Produção;Identificador demonstrativo 0057;30;2025-06-19;2025-03-25 00:00:00
+20058;10188;Integração Interno 058;Certificado SSL;Média;Produção;Identificador demonstrativo 0058;180;2025-06-22;2025-06-01 00:00:00
+20059;10146;Portal Legado 059;Banco de Dados;Baixa;Homologação;Identificador demonstrativo 0059;90;2025-09-21;2025-06-17 00:00:00
+20060;10023;Integração Principal 060;Certificado SSL;Alta;Produção;Identificador demonstrativo 0060;90;2025-06-15;2025-05-08 00:00:00
+20061;10002;Backup Secundário 061;Servidor SSH;Alta;Homologação;Identificador demonstrativo 0061;60;2025-06-04;2025-10-26 00:00:00
+20062;10186;Relatórios Interno 062;API Key;Média;Produção;Identificador demonstrativo 0062;180;2025-03-02;2025-08-27 00:00:00
+20063;10079;Backup Legado 063;Banco de Dados;Baixa;Desenvolvimento;Identificador demonstrativo 0063;60;2025-03-02;2025-11-24 00:00:00
+20064;10076;Clientes Secundário 064;Servidor SSH;Alta;Produção;Identificador demonstrativo 0064;90;2025-03-20;2025-08-21 00:00:00
+20065;10192;Backup Legado 065;Servidor SSH;Baixa;Desenvolvimento;Identificador demonstrativo 0065;180;2025-04-22;2025-05-07 00:00:00
+20066;10175;Pagamentos Externo 066;API Key;Média;Homologação;Identificador demonstrativo 0066;30;2025-10-16;2025-02-27 00:00:00
+20067;10016;Clientes Legado 067;Banco de Dados;Crítica;Homologação;Identificador demonstrativo 0067;120;2025-08-15;2025-03-01 00:00:00
+20068;10175;Documentos Legado 068;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0068;90;2025-01-29;2025-08-21 00:00:00
+20069;10034;Monitoramento Legado 069;Certificado SSL;Crítica;Homologação;Identificador demonstrativo 0069;180;2025-06-07;2025-01-12 00:00:00
+20070;10102;Analytics Principal 070;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0070;30;2025-01-24;2025-08-05 00:00:00
+20071;10089;Pagamentos Principal 071;API Key;Baixa;Produção;Identificador demonstrativo 0071;90;2025-01-17;2025-05-27 00:00:00
+20072;10105;Inventário Secundário 072;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0072;180;2025-08-04;2025-07-11 00:00:00
+20073;10098;Analytics Externo 073;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0073;180;2025-10-04;2025-03-10 00:00:00
+20074;10168;Financeiro Secundário 074;Servidor SSH;Baixa;Homologação;Identificador demonstrativo 0074;120;2025-03-07;2025-04-25 00:00:00
+20075;10001;Relatórios Externo 075;API Key;Média;Desenvolvimento;Identificador demonstrativo 0075;90;2025-09-30;2025-07-14 00:00:00
+20076;10059;Monitoramento Interno 076;Banco de Dados;Alta;Produção;Identificador demonstrativo 0076;180;2025-02-27;2025-01-17 00:00:00
+20077;10170;Clientes Principal 077;Certificado SSL;Alta;Produção;Identificador demonstrativo 0077;30;2025-11-01;2025-01-18 00:00:00
+20078;10115;Autenticação Principal 078;API Key;Alta;Produção;Identificador demonstrativo 0078;120;2025-04-22;2025-01-29 00:00:00
+20079;10036;Autenticação Legado 079;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0079;180;2025-06-14;2025-05-02 00:00:00
+20080;10078;Integração Legado 080;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0080;60;2025-02-01;2025-10-13 00:00:00
+20081;10152;Integração Externo 081;Banco de Dados;Média;Produção;Identificador demonstrativo 0081;60;2025-11-26;2025-07-15 00:00:00
+20082;10135;Documentos Externo 082;Servidor SSH;Alta;Homologação;Identificador demonstrativo 0082;90;2025-04-05;2025-10-03 00:00:00
+20083;10122;Analytics Secundário 083;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0083;45;2025-08-26;2025-01-30 00:00:00
+20084;10144;Backup Legado 084;Certificado SSL;Média;Homologação;Identificador demonstrativo 0084;45;2025-05-11;2025-04-15 00:00:00
+20085;10085;Monitoramento Interno 085;API Key;Crítica;Desenvolvimento;Identificador demonstrativo 0085;45;2025-01-27;2025-05-18 00:00:00
+20086;10097;Analytics Principal 086;API Key;Alta;Desenvolvimento;Identificador demonstrativo 0086;180;2025-10-14;2025-04-22 00:00:00
+20087;10123;Analytics Interno 087;Banco de Dados;Alta;Produção;Identificador demonstrativo 0087;45;2025-04-08;2025-03-02 00:00:00
+20088;10192;Autenticação Legado 088;Certificado SSL;Média;Homologação;Identificador demonstrativo 0088;45;2025-10-10;2025-06-14 00:00:00
+20089;10199;Backup Externo 089;Servidor SSH;Média;Homologação;Identificador demonstrativo 0089;60;2025-05-14;2025-07-04 00:00:00
+20090;10132;Monitoramento Principal 090;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0090;90;2025-06-13;2025-04-15 00:00:00
+20091;10095;Backup Principal 091;Servidor SSH;Média;Produção;Identificador demonstrativo 0091;180;2025-03-16;2025-01-09 00:00:00
+20092;10067;Relatórios Secundário 092;Certificado SSL;Alta;Produção;Identificador demonstrativo 0092;90;2025-10-19;2025-05-06 00:00:00
+20093;10128;Relatórios Externo 093;Servidor SSH;Baixa;Desenvolvimento;Identificador demonstrativo 0093;180;2025-09-09;2025-08-24 00:00:00
+20094;10044;Portal Secundário 094;Servidor SSH;Média;Homologação;Identificador demonstrativo 0094;45;2025-10-05;2025-11-25 00:00:00
+20095;10016;Analytics Principal 095;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0095;30;2025-01-04;2025-07-31 00:00:00
+20096;10036;Financeiro Secundário 096;Banco de Dados;Crítica;Desenvolvimento;Identificador demonstrativo 0096;90;2025-07-11;2025-01-31 00:00:00
+20097;10159;Integração Externo 097;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0097;120;2025-07-30;2025-01-07 00:00:00
+20098;10005;Pagamentos Interno 098;Servidor SSH;Crítica;Desenvolvimento;Identificador demonstrativo 0098;180;2025-08-09;2025-04-02 00:00:00
+20099;10028;Pagamentos Secundário 099;API Key;Alta;Desenvolvimento;Identificador demonstrativo 0099;120;2025-05-10;2025-07-01 00:00:00
+20100;10069;Financeiro Interno 100;Certificado SSL;Baixa;Homologação;Identificador demonstrativo 0100;120;2025-05-05;2025-04-26 00:00:00
+20101;10077;Integração Principal 101;API Key;Crítica;Homologação;Identificador demonstrativo 0101;90;2025-10-10;2025-09-01 00:00:00
+20102;10015;Documentos Secundário 102;API Key;Crítica;Homologação;Identificador demonstrativo 0102;180;2025-06-19;2025-10-17 00:00:00
+20103;10025;Autenticação Secundário 103;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0103;120;2025-09-01;2025-05-19 00:00:00
+20104;10012;Integração Interno 104;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0104;180;2025-01-17;2025-04-02 00:00:00
+20105;10081;Autenticação Legado 105;API Key;Crítica;Desenvolvimento;Identificador demonstrativo 0105;90;2025-02-09;2025-06-03 00:00:00
+20106;10042;Clientes Externo 106;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0106;60;2025-07-16;2025-03-13 00:00:00
+20107;10177;Pagamentos Interno 107;API Key;Crítica;Homologação;Identificador demonstrativo 0107;45;2025-02-08;2025-06-24 00:00:00
+20108;10155;Inventário Interno 108;Certificado SSL;Crítica;Homologação;Identificador demonstrativo 0108;90;2025-09-09;2025-04-27 00:00:00
+20109;10092;Backup Secundário 109;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0109;90;2025-02-13;2025-11-13 00:00:00
+20110;10076;Documentos Principal 110;Banco de Dados;Crítica;Produção;Identificador demonstrativo 0110;90;2025-11-21;2025-03-20 00:00:00
+20111;10190;ERP Interno 111;Certificado SSL;Crítica;Produção;Identificador demonstrativo 0111;60;2025-08-16;2025-07-04 00:00:00
+20112;10195;Financeiro Secundário 112;Servidor SSH;Crítica;Homologação;Identificador demonstrativo 0112;90;2025-10-13;2025-10-12 00:00:00
+20113;10132;Financeiro Principal 113;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0113;30;2025-11-02;2025-11-03 00:00:00
+20114;10084;Gateway Interno 114;Certificado SSL;Alta;Produção;Identificador demonstrativo 0114;180;2025-10-14;2025-05-05 00:00:00
+20115;10147;Integração Externo 115;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0115;60;2025-05-18;2025-09-10 00:00:00
+20116;10038;Portal Externo 116;API Key;Alta;Homologação;Identificador demonstrativo 0116;90;2025-02-09;2025-07-04 00:00:00
+20117;10065;Documentos Externo 117;Banco de Dados;Média;Produção;Identificador demonstrativo 0117;90;2025-02-24;2025-03-11 00:00:00
+20118;10078;Backup Interno 118;API Key;Média;Homologação;Identificador demonstrativo 0118;60;2025-08-14;2025-06-21 00:00:00
+20119;10111;Relatórios Interno 119;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0119;45;2025-09-03;2025-06-10 00:00:00
+20120;10046;ERP Interno 120;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0120;90;2025-10-22;2025-05-05 00:00:00
+20121;10084;Relatórios Externo 121;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0121;45;2025-10-31;2025-10-07 00:00:00
+20122;10047;Documentos Externo 122;API Key;Baixa;Produção;Identificador demonstrativo 0122;90;2025-05-30;2025-02-05 00:00:00
+20123;10105;Portal Interno 123;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0123;45;2025-08-05;2025-07-13 00:00:00
+20124;10019;Clientes Externo 124;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0124;120;2025-08-03;2025-10-06 00:00:00
+20125;10010;Documentos Legado 125;Servidor SSH;Média;Produção;Identificador demonstrativo 0125;30;2025-05-08;2025-07-01 00:00:00
+20126;10043;Clientes Externo 126;API Key;Baixa;Homologação;Identificador demonstrativo 0126;90;2025-02-24;2025-01-06 00:00:00
+20127;10026;Autenticação Legado 127;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0127;120;2025-10-22;2025-04-24 00:00:00
+20128;10115;Backup Externo 128;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0128;180;2025-09-14;2025-03-19 00:00:00
+20129;10089;Monitoramento Principal 129;API Key;Alta;Produção;Identificador demonstrativo 0129;30;2025-03-14;2025-06-28 00:00:00
+20130;10080;Monitoramento Secundário 130;Servidor SSH;Média;Homologação;Identificador demonstrativo 0130;90;2025-02-19;2025-08-13 00:00:00
+20131;10185;ERP Principal 131;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0131;30;2025-01-12;2025-06-25 00:00:00
+20132;10166;Integração Secundário 132;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0132;45;2025-09-22;2025-03-31 00:00:00
+20133;10142;ERP Legado 133;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0133;45;2025-07-27;2025-11-19 00:00:00
+20134;10048;Integração Externo 134;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0134;120;2025-04-12;2025-08-19 00:00:00
+20135;10152;Backup Principal 135;Certificado SSL;Média;Produção;Identificador demonstrativo 0135;60;2025-02-02;2025-10-23 00:00:00
+20136;10027;ERP Interno 136;Banco de Dados;Alta;Produção;Identificador demonstrativo 0136;60;2025-09-08;2025-09-28 00:00:00
+20137;10164;Clientes Externo 137;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0137;30;2025-06-28;2025-06-30 00:00:00
+20138;10118;Analytics Interno 138;Banco de Dados;Baixa;Desenvolvimento;Identificador demonstrativo 0138;30;2025-03-10;2025-06-10 00:00:00
+20139;10031;Relatórios Principal 139;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0139;45;2025-09-19;2025-07-18 00:00:00
+20140;10108;Clientes Externo 140;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0140;180;2025-10-03;2025-11-27 00:00:00
+20141;10045;Monitoramento Interno 141;Banco de Dados;Crítica;Homologação;Identificador demonstrativo 0141;90;2025-11-14;2025-01-28 00:00:00
+20142;10092;Monitoramento Secundário 142;API Key;Alta;Homologação;Identificador demonstrativo 0142;120;2025-09-16;2025-09-11 00:00:00
+20143;10105;Backup Externo 143;Certificado SSL;Média;Produção;Identificador demonstrativo 0143;120;2025-01-16;2025-04-23 00:00:00
+20144;10075;Relatórios Secundário 144;API Key;Média;Produção;Identificador demonstrativo 0144;90;2025-10-17;2025-09-11 00:00:00
+20145;10141;Clientes Principal 145;API Key;Alta;Desenvolvimento;Identificador demonstrativo 0145;60;2025-10-05;2025-01-22 00:00:00
+20146;10195;Pagamentos Secundário 146;Certificado SSL;Baixa;Produção;Identificador demonstrativo 0146;180;2025-05-07;2025-06-02 00:00:00
+20147;10009;Relatórios Interno 147;Certificado SSL;Baixa;Produção;Identificador demonstrativo 0147;90;2025-03-02;2025-05-02 00:00:00
+20148;10054;Analytics Legado 148;Servidor SSH;Média;Produção;Identificador demonstrativo 0148;120;2025-03-13;2025-04-16 00:00:00
+20149;10053;Clientes Interno 149;API Key;Média;Desenvolvimento;Identificador demonstrativo 0149;120;2025-03-28;2025-06-15 00:00:00
+20150;10181;Relatórios Legado 150;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0150;180;2025-02-18;2025-03-11 00:00:00
+20151;10193;Gateway Interno 151;Certificado SSL;Baixa;Produção;Identificador demonstrativo 0151;180;2025-03-09;2025-05-08 00:00:00
+20152;10038;Analytics Secundário 152;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0152;90;2025-09-08;2025-03-14 00:00:00
+20153;10148;Integração Externo 153;Servidor SSH;Alta;Produção;Identificador demonstrativo 0153;180;2025-02-17;2025-07-26 00:00:00
+20154;10132;Documentos Interno 154;Servidor SSH;Média;Homologação;Identificador demonstrativo 0154;60;2025-10-25;2025-01-02 00:00:00
+20155;10199;Documentos Externo 155;API Key;Média;Desenvolvimento;Identificador demonstrativo 0155;60;2025-02-02;2025-10-01 00:00:00
+20156;10102;Backup Secundário 156;Banco de Dados;Média;Homologação;Identificador demonstrativo 0156;60;2025-06-22;2025-10-08 00:00:00
+20157;10148;Clientes Externo 157;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0157;30;2025-01-24;2025-02-20 00:00:00
+20158;10161;Gateway Principal 158;Certificado SSL;Baixa;Produção;Identificador demonstrativo 0158;90;2025-08-22;2025-01-01 00:00:00
+20159;10110;Documentos Secundário 159;Banco de Dados;Baixa;Homologação;Identificador demonstrativo 0159;45;2025-05-21;2025-02-17 00:00:00
+20160;10168;Relatórios Principal 160;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0160;45;2025-01-27;2025-07-22 00:00:00
+20161;10161;Documentos Secundário 161;Servidor SSH;Alta;Produção;Identificador demonstrativo 0161;180;2025-02-18;2025-01-01 00:00:00
+20162;10055;Financeiro Secundário 162;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0162;180;2025-08-16;2025-01-05 00:00:00
+20163;10003;Analytics Principal 163;Servidor SSH;Baixa;Homologação;Identificador demonstrativo 0163;180;2025-03-09;2025-09-02 00:00:00
+20164;10019;Backup Principal 164;Banco de Dados;Média;Produção;Identificador demonstrativo 0164;30;2025-06-10;2025-07-08 00:00:00
+20165;10077;Backup Secundário 165;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0165;45;2025-02-05;2025-09-29 00:00:00
+20166;10145;Clientes Secundário 166;API Key;Alta;Desenvolvimento;Identificador demonstrativo 0166;45;2025-11-18;2025-03-19 00:00:00
+20167;10106;Analytics Secundário 167;Certificado SSL;Crítica;Produção;Identificador demonstrativo 0167;45;2025-03-05;2025-10-29 00:00:00
+20168;10187;ERP Externo 168;Certificado SSL;Alta;Produção;Identificador demonstrativo 0168;45;2025-05-22;2025-11-27 00:00:00
+20169;10022;Pagamentos Legado 169;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0169;60;2025-01-14;2025-06-04 00:00:00
+20170;10053;Documentos Externo 170;Banco de Dados;Alta;Produção;Identificador demonstrativo 0170;45;2025-09-11;2025-07-17 00:00:00
+20171;10029;Monitoramento Legado 171;Banco de Dados;Crítica;Produção;Identificador demonstrativo 0171;60;2025-06-12;2025-03-09 00:00:00
+20172;10100;ERP Legado 172;Certificado SSL;Média;Homologação;Identificador demonstrativo 0172;30;2025-01-09;2025-10-28 00:00:00
+20173;10018;Relatórios Secundário 173;API Key;Crítica;Produção;Identificador demonstrativo 0173;90;2025-09-17;2025-05-27 00:00:00
+20174;10161;Backup Externo 174;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0174;120;2025-11-12;2025-03-20 00:00:00
+20175;10072;Relatórios Principal 175;API Key;Média;Produção;Identificador demonstrativo 0175;45;2025-10-02;2025-06-17 00:00:00
+20176;10101;Relatórios Externo 176;API Key;Média;Produção;Identificador demonstrativo 0176;30;2025-05-06;2025-02-14 00:00:00
+20177;10112;Monitoramento Legado 177;API Key;Média;Homologação;Identificador demonstrativo 0177;180;2025-03-31;2025-03-03 00:00:00
+20178;10004;Documentos Principal 178;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0178;120;2025-09-22;2025-05-13 00:00:00
+20179;10043;Portal Interno 179;Servidor SSH;Média;Produção;Identificador demonstrativo 0179;30;2025-06-21;2025-08-08 00:00:00
+20180;10070;Relatórios Legado 180;API Key;Média;Homologação;Identificador demonstrativo 0180;90;2025-09-19;2025-07-04 00:00:00
+20181;10015;Analytics Legado 181;Certificado SSL;Alta;Produção;Identificador demonstrativo 0181;60;2025-02-22;2025-10-21 00:00:00
+20182;10173;Autenticação Legado 182;API Key;Crítica;Produção;Identificador demonstrativo 0182;45;2025-01-24;2025-08-30 00:00:00
+20183;10094;Portal Secundário 183;Certificado SSL;Baixa;Produção;Identificador demonstrativo 0183;120;2025-08-03;2025-04-25 00:00:00
+20184;10083;Backup Interno 184;Banco de Dados;Alta;Produção;Identificador demonstrativo 0184;120;2025-07-10;2025-03-03 00:00:00
+20185;10129;Portal Secundário 185;API Key;Média;Produção;Identificador demonstrativo 0185;90;2025-02-05;2025-08-27 00:00:00
+20186;10073;ERP Principal 186;Servidor SSH;Média;Produção;Identificador demonstrativo 0186;60;2025-04-13;2025-05-30 00:00:00
+20187;10145;Documentos Legado 187;Servidor SSH;Alta;Homologação;Identificador demonstrativo 0187;120;2025-09-10;2025-04-11 00:00:00
+20188;10188;Portal Principal 188;Banco de Dados;Baixa;Produção;Identificador demonstrativo 0188;45;2025-10-05;2025-06-27 00:00:00
+20189;10163;ERP Principal 189;API Key;Média;Homologação;Identificador demonstrativo 0189;180;2025-06-07;2025-02-23 00:00:00
+20190;10053;Backup Externo 190;Banco de Dados;Baixa;Produção;Identificador demonstrativo 0190;180;2025-05-24;2025-02-17 00:00:00
+20191;10012;Analytics Legado 191;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0191;90;2025-02-13;2025-10-25 00:00:00
+20192;10025;Integração Externo 192;Banco de Dados;Crítica;Desenvolvimento;Identificador demonstrativo 0192;30;2025-08-11;2025-03-08 00:00:00
+20193;10061;Relatórios Interno 193;Servidor SSH;Baixa;Homologação;Identificador demonstrativo 0193;180;2025-06-17;2025-06-12 00:00:00
+20194;10116;Autenticação Principal 194;Servidor SSH;Baixa;Produção;Identificador demonstrativo 0194;120;2025-02-25;2025-03-21 00:00:00
+20195;10028;Monitoramento Externo 195;Banco de Dados;Alta;Produção;Identificador demonstrativo 0195;120;2025-07-03;2025-04-17 00:00:00
+20196;10116;Monitoramento Interno 196;Servidor SSH;Baixa;Produção;Identificador demonstrativo 0196;45;2025-06-05;2025-11-05 00:00:00
+20197;10011;Analytics Interno 197;Banco de Dados;Crítica;Desenvolvimento;Identificador demonstrativo 0197;45;2025-07-02;2025-07-22 00:00:00
+20198;10132;Integração Interno 198;API Key;Alta;Produção;Identificador demonstrativo 0198;30;2025-07-27;2025-08-20 00:00:00
+20199;10143;Financeiro Externo 199;Banco de Dados;Crítica;Produção;Identificador demonstrativo 0199;30;2025-01-07;2025-02-01 00:00:00
+20200;10200;Portal Secundário 200;Banco de Dados;Média;Homologação;Identificador demonstrativo 0200;180;2025-11-19;2025-11-27 00:00:00
+20201;10022;Analytics Principal 201;Servidor SSH;Crítica;Produção;Identificador demonstrativo 0201;45;2025-11-27;2025-08-16 00:00:00
+20202;10033;Analytics Interno 202;API Key;Crítica;Homologação;Identificador demonstrativo 0202;30;2025-03-28;2025-10-21 00:00:00
+20203;10111;Monitoramento Principal 203;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0203;45;2025-07-01;2025-04-20 00:00:00
+20204;10048;Relatórios Externo 204;Servidor SSH;Baixa;Produção;Identificador demonstrativo 0204;120;2025-11-14;2025-11-12 00:00:00
+20205;10063;Monitoramento Externo 205;Servidor SSH;Baixa;Homologação;Identificador demonstrativo 0205;30;2025-02-14;2025-05-24 00:00:00
+20206;10099;Backup Secundário 206;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0206;45;2025-11-19;2025-10-06 00:00:00
+20207;10005;Inventário Interno 207;Certificado SSL;Média;Homologação;Identificador demonstrativo 0207;60;2025-10-17;2025-09-15 00:00:00
+20208;10083;Relatórios Secundário 208;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0208;45;2025-01-16;2025-05-24 00:00:00
+20209;10015;Pagamentos Interno 209;Certificado SSL;Média;Produção;Identificador demonstrativo 0209;45;2025-02-21;2025-05-07 00:00:00
+20210;10169;Relatórios Legado 210;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0210;30;2025-04-23;2025-10-22 00:00:00
+20211;10100;Analytics Secundário 211;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0211;60;2025-07-03;2025-10-30 00:00:00
+20212;10008;Clientes Legado 212;Servidor SSH;Crítica;Produção;Identificador demonstrativo 0212;90;2025-10-05;2025-06-08 00:00:00
+20213;10045;Gateway Principal 213;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0213;45;2025-01-11;2025-09-27 00:00:00
+20214;10123;ERP Legado 214;API Key;Alta;Produção;Identificador demonstrativo 0214;60;2025-04-01;2025-06-15 00:00:00
+20215;10016;Portal Legado 215;API Key;Média;Produção;Identificador demonstrativo 0215;30;2025-09-27;2025-07-06 00:00:00
+20216;10019;Documentos Externo 216;Servidor SSH;Média;Homologação;Identificador demonstrativo 0216;60;2025-06-15;2025-03-11 00:00:00
+20217;10041;Inventário Externo 217;Certificado SSL;Média;Produção;Identificador demonstrativo 0217;180;2025-10-15;2025-11-11 00:00:00
+20218;10092;Integração Legado 218;Banco de Dados;Média;Homologação;Identificador demonstrativo 0218;60;2025-05-31;2025-03-07 00:00:00
+20219;10046;Documentos Legado 219;API Key;Alta;Desenvolvimento;Identificador demonstrativo 0219;30;2025-04-04;2025-11-05 00:00:00
+20220;10082;Integração Legado 220;Banco de Dados;Crítica;Homologação;Identificador demonstrativo 0220;45;2025-06-19;2025-02-09 00:00:00
+20221;10061;ERP Secundário 221;Servidor SSH;Média;Produção;Identificador demonstrativo 0221;180;2025-11-24;2025-06-21 00:00:00
+20222;10115;Relatórios Secundário 222;API Key;Alta;Produção;Identificador demonstrativo 0222;60;2025-05-12;2025-02-25 00:00:00
+20223;10185;Gateway Externo 223;API Key;Alta;Homologação;Identificador demonstrativo 0223;45;2025-07-31;2025-09-10 00:00:00
+20224;10097;Pagamentos Externo 224;Servidor SSH;Crítica;Homologação;Identificador demonstrativo 0224;120;2025-04-26;2025-03-25 00:00:00
+20225;10116;Inventário Principal 225;API Key;Alta;Homologação;Identificador demonstrativo 0225;60;2025-02-23;2025-02-07 00:00:00
+20226;10088;Backup Secundário 226;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0226;30;2025-06-23;2025-11-01 00:00:00
+20227;10158;Documentos Principal 227;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0227;45;2025-11-07;2025-08-11 00:00:00
+20228;10041;Financeiro Interno 228;API Key;Alta;Produção;Identificador demonstrativo 0228;90;2025-10-11;2025-10-04 00:00:00
+20229;10068;Relatórios Secundário 229;Servidor SSH;Crítica;Homologação;Identificador demonstrativo 0229;120;2025-10-09;2025-09-09 00:00:00
+20230;10040;ERP Principal 230;API Key;Alta;Homologação;Identificador demonstrativo 0230;180;2025-11-17;2025-11-04 00:00:00
+20231;10123;Financeiro Principal 231;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0231;60;2025-02-11;2025-08-31 00:00:00
+20232;10030;Inventário Externo 232;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0232;60;2025-02-16;2025-11-25 00:00:00
+20233;10140;Portal Interno 233;Certificado SSL;Baixa;Homologação;Identificador demonstrativo 0233;45;2025-08-17;2025-01-23 00:00:00
+20234;10068;Monitoramento Interno 234;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0234;120;2025-02-01;2025-03-19 00:00:00
+20235;10193;Financeiro Interno 235;API Key;Média;Homologação;Identificador demonstrativo 0235;120;2025-04-27;2025-10-11 00:00:00
+20236;10016;Analytics Legado 236;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0236;180;2025-09-01;2025-10-21 00:00:00
+20237;10061;Relatórios Principal 237;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0237;30;2025-09-15;2025-10-20 00:00:00
+20238;10133;Financeiro Externo 238;Banco de Dados;Alta;Produção;Identificador demonstrativo 0238;45;2025-04-09;2025-03-06 00:00:00
+20239;10011;Financeiro Externo 239;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0239;45;2025-11-01;2025-05-13 00:00:00
+20240;10082;Financeiro Externo 240;API Key;Média;Desenvolvimento;Identificador demonstrativo 0240;60;2025-05-22;2025-09-24 00:00:00
+20241;10118;Inventário Legado 241;API Key;Média;Homologação;Identificador demonstrativo 0241;30;2025-08-01;2025-03-18 00:00:00
+20242;10038;Financeiro Legado 242;API Key;Média;Homologação;Identificador demonstrativo 0242;120;2025-06-26;2025-07-30 00:00:00
+20243;10068;Integração Externo 243;Certificado SSL;Média;Homologação;Identificador demonstrativo 0243;30;2025-03-30;2025-05-22 00:00:00
+20244;10104;Clientes Legado 244;Banco de Dados;Média;Homologação;Identificador demonstrativo 0244;30;2025-07-22;2025-06-19 00:00:00
+20245;10177;Gateway Externo 245;Banco de Dados;Baixa;Homologação;Identificador demonstrativo 0245;30;2025-06-22;2025-06-05 00:00:00
+20246;10080;Analytics Externo 246;Servidor SSH;Baixa;Desenvolvimento;Identificador demonstrativo 0246;30;2025-04-27;2025-03-10 00:00:00
+20247;10077;Inventário Interno 247;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0247;120;2025-11-27;2025-02-15 00:00:00
+20248;10049;Autenticação Externo 248;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0248;60;2025-01-29;2025-09-21 00:00:00
+20249;10041;Relatórios Legado 249;API Key;Alta;Desenvolvimento;Identificador demonstrativo 0249;120;2025-01-15;2025-03-30 00:00:00
+20250;10050;Analytics Principal 250;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0250;30;2025-07-04;2025-04-12 00:00:00
+20251;10071;Analytics Externo 251;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0251;30;2025-01-16;2025-05-04 00:00:00
+20252;10096;Clientes Externo 252;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0252;120;2025-10-10;2025-06-29 00:00:00
+20253;10089;Analytics Interno 253;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0253;30;2025-05-26;2025-01-15 00:00:00
+20254;10099;Portal Legado 254;API Key;Média;Produção;Identificador demonstrativo 0254;45;2025-04-26;2025-04-16 00:00:00
+20255;10069;Pagamentos Principal 255;Certificado SSL;Baixa;Desenvolvimento;Identificador demonstrativo 0255;30;2025-08-31;2025-03-09 00:00:00
+20256;10166;Clientes Principal 256;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0256;60;2025-11-26;2025-05-21 00:00:00
+20257;10109;Analytics Interno 257;Certificado SSL;Média;Produção;Identificador demonstrativo 0257;90;2025-06-04;2025-09-24 00:00:00
+20258;10160;Clientes Principal 258;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0258;60;2025-10-15;2025-11-01 00:00:00
+20259;10156;Relatórios Principal 259;Servidor SSH;Média;Homologação;Identificador demonstrativo 0259;60;2025-11-24;2025-06-16 00:00:00
+20260;10071;Integração Interno 260;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0260;45;2025-01-30;2025-11-04 00:00:00
+20261;10104;Integração Secundário 261;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0261;90;2025-06-01;2025-05-13 00:00:00
+20262;10108;Backup Principal 262;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0262;45;2025-06-25;2025-04-24 00:00:00
+20263;10176;Integração Interno 263;Certificado SSL;Média;Produção;Identificador demonstrativo 0263;180;2025-10-13;2025-04-03 00:00:00
+20264;10076;Monitoramento Secundário 264;API Key;Média;Desenvolvimento;Identificador demonstrativo 0264;120;2025-04-04;2025-06-21 00:00:00
+20265;10168;Autenticação Interno 265;API Key;Alta;Homologação;Identificador demonstrativo 0265;90;2025-06-19;2025-07-10 00:00:00
+20266;10067;Monitoramento Principal 266;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0266;120;2025-10-25;2025-11-14 00:00:00
+20267;10019;Autenticação Legado 267;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0267;90;2025-09-29;2025-06-02 00:00:00
+20268;10106;Analytics Secundário 268;API Key;Crítica;Produção;Identificador demonstrativo 0268;60;2025-07-29;2025-10-19 00:00:00
+20269;10118;ERP Secundário 269;Banco de Dados;Média;Homologação;Identificador demonstrativo 0269;60;2025-11-20;2025-04-01 00:00:00
+20270;10081;Gateway Externo 270;API Key;Alta;Produção;Identificador demonstrativo 0270;120;2025-03-23;2025-09-08 00:00:00
+20271;10196;Portal Legado 271;API Key;Alta;Homologação;Identificador demonstrativo 0271;90;2025-08-08;2025-09-02 00:00:00
+20272;10099;Gateway Legado 272;API Key;Alta;Homologação;Identificador demonstrativo 0272;30;2025-06-14;2025-09-29 00:00:00
+20273;10049;Integração Principal 273;API Key;Média;Produção;Identificador demonstrativo 0273;45;2025-06-26;2025-06-09 00:00:00
+20274;10034;Backup Legado 274;API Key;Média;Produção;Identificador demonstrativo 0274;30;2025-01-24;2025-06-02 00:00:00
+20275;10075;Documentos Legado 275;Certificado SSL;Média;Homologação;Identificador demonstrativo 0275;90;2025-03-10;2025-06-25 00:00:00
+20276;10126;Inventário Secundário 276;Servidor SSH;Alta;Homologação;Identificador demonstrativo 0276;30;2025-04-27;2025-04-25 00:00:00
+20277;10187;Autenticação Principal 277;Banco de Dados;Média;Produção;Identificador demonstrativo 0277;30;2025-07-07;2025-01-20 00:00:00
+20278;10097;Inventário Legado 278;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0278;30;2025-02-25;2025-01-11 00:00:00
+20279;10013;Backup Externo 279;API Key;Alta;Desenvolvimento;Identificador demonstrativo 0279;60;2025-08-31;2025-03-20 00:00:00
+20280;10053;Relatórios Externo 280;API Key;Média;Desenvolvimento;Identificador demonstrativo 0280;120;2025-05-19;2025-11-15 00:00:00
+20281;10156;Backup Principal 281;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0281;30;2025-05-25;2025-02-28 00:00:00
+20282;10028;Autenticação Legado 282;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0282;120;2025-04-14;2025-07-03 00:00:00
+20283;10181;Relatórios Secundário 283;Certificado SSL;Crítica;Homologação;Identificador demonstrativo 0283;45;2025-09-04;2025-06-19 00:00:00
+20284;10061;Gateway Principal 284;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0284;180;2025-09-10;2025-03-18 00:00:00
+20285;10024;Documentos Principal 285;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0285;45;2025-08-22;2025-06-01 00:00:00
+20286;10068;Gateway Principal 286;Certificado SSL;Média;Produção;Identificador demonstrativo 0286;60;2025-07-04;2025-06-10 00:00:00
+20287;10110;Financeiro Principal 287;API Key;Crítica;Produção;Identificador demonstrativo 0287;180;2025-03-29;2025-06-18 00:00:00
+20288;10092;Clientes Interno 288;Certificado SSL;Baixa;Produção;Identificador demonstrativo 0288;60;2025-06-25;2025-04-04 00:00:00
+20289;10030;Backup Externo 289;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0289;180;2025-09-02;2025-08-04 00:00:00
+20290;10167;Financeiro Secundário 290;Banco de Dados;Média;Produção;Identificador demonstrativo 0290;45;2025-02-23;2025-08-02 00:00:00
+20291;10152;Inventário Legado 291;Certificado SSL;Média;Produção;Identificador demonstrativo 0291;120;2025-07-14;2025-07-03 00:00:00
+20292;10157;Analytics Secundário 292;API Key;Média;Homologação;Identificador demonstrativo 0292;30;2025-07-30;2025-08-14 00:00:00
+20293;10012;Relatórios Interno 293;API Key;Crítica;Desenvolvimento;Identificador demonstrativo 0293;120;2025-10-23;2025-10-17 00:00:00
+20294;10058;Pagamentos Legado 294;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0294;30;2025-08-10;2025-05-08 00:00:00
+20295;10124;Integração Externo 295;Servidor SSH;Crítica;Desenvolvimento;Identificador demonstrativo 0295;120;2025-01-28;2025-01-06 00:00:00
+20296;10165;Pagamentos Externo 296;Banco de Dados;Baixa;Produção;Identificador demonstrativo 0296;30;2025-09-09;2025-06-14 00:00:00
+20297;10062;Relatórios Principal 297;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0297;180;2025-07-13;2025-07-26 00:00:00
+20298;10061;Monitoramento Externo 298;API Key;Média;Homologação;Identificador demonstrativo 0298;30;2025-09-13;2025-08-17 00:00:00
+20299;10081;Monitoramento Principal 299;API Key;Crítica;Homologação;Identificador demonstrativo 0299;30;2025-10-13;2025-10-09 00:00:00
+20300;10001;Inventário Legado 300;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0300;60;2025-09-18;2025-10-15 00:00:00
+20301;10053;ERP Interno 301;Certificado SSL;Média;Produção;Identificador demonstrativo 0301;90;2025-06-19;2025-10-14 00:00:00
+20302;10197;Documentos Interno 302;Certificado SSL;Média;Produção;Identificador demonstrativo 0302;30;2025-04-24;2025-01-02 00:00:00
+20303;10088;Analytics Interno 303;Servidor SSH;Média;Homologação;Identificador demonstrativo 0303;180;2025-02-24;2025-01-24 00:00:00
+20304;10043;Portal Externo 304;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0304;45;2025-04-07;2025-03-03 00:00:00
+20305;10101;Monitoramento Secundário 305;Banco de Dados;Média;Produção;Identificador demonstrativo 0305;90;2025-01-24;2025-11-21 00:00:00
+20306;10173;Inventário Externo 306;API Key;Média;Desenvolvimento;Identificador demonstrativo 0306;120;2025-03-10;2025-09-13 00:00:00
+20307;10002;Pagamentos Externo 307;API Key;Média;Homologação;Identificador demonstrativo 0307;120;2025-04-01;2025-10-24 00:00:00
+20308;10045;Financeiro Externo 308;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0308;60;2025-09-16;2025-07-16 00:00:00
+20309;10108;Relatórios Externo 309;Banco de Dados;Baixa;Homologação;Identificador demonstrativo 0309;90;2025-03-10;2025-03-12 00:00:00
+20310;10106;Analytics Legado 310;Servidor SSH;Baixa;Desenvolvimento;Identificador demonstrativo 0310;180;2025-10-11;2025-11-20 00:00:00
+20311;10056;Autenticação Legado 311;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0311;60;2025-03-09;2025-04-02 00:00:00
+20312;10129;Documentos Principal 312;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0312;90;2025-10-26;2025-10-20 00:00:00
+20313;10171;Integração Legado 313;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0313;30;2025-09-25;2025-02-24 00:00:00
+20314;10007;Portal Principal 314;Certificado SSL;Média;Produção;Identificador demonstrativo 0314;60;2025-03-24;2025-05-27 00:00:00
+20315;10175;Portal Principal 315;Servidor SSH;Média;Homologação;Identificador demonstrativo 0315;45;2025-10-05;2025-01-17 00:00:00
+20316;10092;Financeiro Legado 316;Certificado SSL;Baixa;Desenvolvimento;Identificador demonstrativo 0316;120;2025-04-25;2025-10-15 00:00:00
+20317;10100;Pagamentos Interno 317;Banco de Dados;Média;Produção;Identificador demonstrativo 0317;90;2025-07-18;2025-08-02 00:00:00
+20318;10176;Pagamentos Principal 318;Servidor SSH;Crítica;Homologação;Identificador demonstrativo 0318;45;2025-11-14;2025-08-15 00:00:00
+20319;10058;Inventário Legado 319;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0319;45;2025-04-10;2025-05-31 00:00:00
+20320;10115;Integração Principal 320;Banco de Dados;Alta;Produção;Identificador demonstrativo 0320;180;2025-09-21;2025-03-03 00:00:00
+20321;10097;Backup Interno 321;API Key;Média;Produção;Identificador demonstrativo 0321;45;2025-10-27;2025-05-11 00:00:00
+20322;10002;Monitoramento Secundário 322;Servidor SSH;Crítica;Homologação;Identificador demonstrativo 0322;120;2025-01-27;2025-11-17 00:00:00
+20323;10158;Monitoramento Legado 323;Servidor SSH;Média;Produção;Identificador demonstrativo 0323;180;2025-06-12;2025-09-27 00:00:00
+20324;10057;Pagamentos Principal 324;Banco de Dados;Média;Produção;Identificador demonstrativo 0324;90;2025-10-06;2025-10-02 00:00:00
+20325;10104;ERP Secundário 325;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0325;60;2025-06-19;2025-07-04 00:00:00
+20326;10076;Inventário Legado 326;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0326;180;2025-01-05;2025-02-28 00:00:00
+20327;10172;Monitoramento Secundário 327;Servidor SSH;Baixa;Desenvolvimento;Identificador demonstrativo 0327;120;2025-05-05;2025-01-21 00:00:00
+20328;10175;Backup Principal 328;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0328;180;2025-05-25;2025-01-13 00:00:00
+20329;10133;Pagamentos Legado 329;Servidor SSH;Alta;Produção;Identificador demonstrativo 0329;60;2025-04-09;2025-06-14 00:00:00
+20330;10132;Financeiro Secundário 330;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0330;120;2025-01-04;2025-11-17 00:00:00
+20331;10017;Integração Secundário 331;Banco de Dados;Baixa;Homologação;Identificador demonstrativo 0331;30;2025-04-16;2025-10-03 00:00:00
+20332;10180;Integração Principal 332;Certificado SSL;Média;Produção;Identificador demonstrativo 0332;30;2025-08-24;2025-06-19 00:00:00
+20333;10010;Financeiro Principal 333;API Key;Alta;Homologação;Identificador demonstrativo 0333;120;2025-02-06;2025-10-22 00:00:00
+20334;10059;Backup Externo 334;Servidor SSH;Média;Homologação;Identificador demonstrativo 0334;90;2025-06-11;2025-01-09 00:00:00
+20335;10100;Pagamentos Principal 335;API Key;Média;Desenvolvimento;Identificador demonstrativo 0335;30;2025-10-27;2025-01-24 00:00:00
+20336;10180;ERP Legado 336;API Key;Crítica;Desenvolvimento;Identificador demonstrativo 0336;60;2025-11-07;2025-02-14 00:00:00
+20337;10073;Backup Externo 337;Certificado SSL;Média;Produção;Identificador demonstrativo 0337;90;2025-03-22;2025-10-01 00:00:00
+20338;10057;Documentos Externo 338;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0338;60;2025-11-21;2025-03-15 00:00:00
+20339;10077;Gateway Legado 339;Servidor SSH;Baixa;Produção;Identificador demonstrativo 0339;30;2025-01-22;2025-01-03 00:00:00
+20340;10147;Pagamentos Legado 340;Certificado SSL;Baixa;Homologação;Identificador demonstrativo 0340;45;2025-06-26;2025-04-19 00:00:00
+20341;10106;Portal Secundário 341;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0341;45;2025-02-28;2025-04-03 00:00:00
+20342;10172;Analytics Legado 342;API Key;Média;Desenvolvimento;Identificador demonstrativo 0342;30;2025-05-29;2025-02-04 00:00:00
+20343;10065;Autenticação Legado 343;API Key;Média;Homologação;Identificador demonstrativo 0343;60;2025-03-07;2025-05-01 00:00:00
+20344;10026;Clientes Principal 344;Servidor SSH;Baixa;Homologação;Identificador demonstrativo 0344;90;2025-08-19;2025-06-18 00:00:00
+20345;10158;Documentos Legado 345;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0345;60;2025-06-11;2025-08-08 00:00:00
+20346;10044;ERP Secundário 346;API Key;Média;Desenvolvimento;Identificador demonstrativo 0346;180;2025-11-25;2025-08-12 00:00:00
+20347;10071;Portal Interno 347;Servidor SSH;Baixa;Homologação;Identificador demonstrativo 0347;90;2025-07-03;2025-06-06 00:00:00
+20348;10125;Portal Legado 348;API Key;Crítica;Homologação;Identificador demonstrativo 0348;45;2025-10-03;2025-04-11 00:00:00
+20349;10068;Documentos Principal 349;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0349;180;2025-01-16;2025-10-25 00:00:00
+20350;10149;Inventário Legado 350;Certificado SSL;Alta;Produção;Identificador demonstrativo 0350;120;2025-05-14;2025-10-06 00:00:00
+20351;10139;Integração Secundário 351;Certificado SSL;Alta;Produção;Identificador demonstrativo 0351;120;2025-05-29;2025-03-10 00:00:00
+20352;10119;Backup Interno 352;API Key;Média;Desenvolvimento;Identificador demonstrativo 0352;45;2025-11-11;2025-03-26 00:00:00
+20353;10194;Monitoramento Secundário 353;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0353;180;2025-03-16;2025-09-05 00:00:00
+20354;10092;Autenticação Externo 354;API Key;Alta;Homologação;Identificador demonstrativo 0354;60;2025-04-30;2025-01-22 00:00:00
+20355;10172;Pagamentos Interno 355;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0355;30;2025-01-21;2025-06-15 00:00:00
+20356;10027;Analytics Interno 356;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0356;45;2025-07-12;2025-07-13 00:00:00
+20357;10094;Pagamentos Interno 357;API Key;Alta;Produção;Identificador demonstrativo 0357;120;2025-07-27;2025-06-30 00:00:00
+20358;10089;Inventário Externo 358;Certificado SSL;Baixa;Produção;Identificador demonstrativo 0358;120;2025-03-13;2025-08-14 00:00:00
+20359;10043;Financeiro Legado 359;Banco de Dados;Média;Produção;Identificador demonstrativo 0359;45;2025-04-06;2025-03-22 00:00:00
+20360;10093;Integração Secundário 360;API Key;Alta;Homologação;Identificador demonstrativo 0360;180;2025-02-28;2025-09-04 00:00:00
+20361;10173;Monitoramento Secundário 361;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0361;90;2025-01-12;2025-05-05 00:00:00
+20362;10012;Clientes Legado 362;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0362;120;2025-01-21;2025-10-21 00:00:00
+20363;10038;Portal Interno 363;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0363;90;2025-11-03;2025-10-16 00:00:00
+20364;10164;Documentos Interno 364;API Key;Baixa;Produção;Identificador demonstrativo 0364;90;2025-11-07;2025-08-30 00:00:00
+20365;10124;Autenticação Externo 365;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0365;45;2025-11-16;2025-09-19 00:00:00
+20366;10068;Documentos Interno 366;Banco de Dados;Baixa;Desenvolvimento;Identificador demonstrativo 0366;120;2025-02-05;2025-04-28 00:00:00
+20367;10097;Portal Principal 367;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0367;120;2025-08-03;2025-03-18 00:00:00
+20368;10156;Portal Externo 368;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0368;30;2025-09-30;2025-09-15 00:00:00
+20369;10193;Financeiro Externo 369;API Key;Média;Desenvolvimento;Identificador demonstrativo 0369;120;2025-01-01;2025-08-09 00:00:00
+20370;10134;ERP Principal 370;Certificado SSL;Média;Homologação;Identificador demonstrativo 0370;45;2025-09-04;2025-07-15 00:00:00
+20371;10090;Backup Secundário 371;API Key;Alta;Produção;Identificador demonstrativo 0371;30;2025-05-26;2025-11-03 00:00:00
+20372;10140;Relatórios Secundário 372;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0372;30;2025-10-23;2025-09-25 00:00:00
+20373;10031;Backup Secundário 373;API Key;Média;Homologação;Identificador demonstrativo 0373;90;2025-07-05;2025-02-24 00:00:00
+20374;10040;Integração Legado 374;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0374;90;2025-10-17;2025-07-07 00:00:00
+20375;10157;Integração Externo 375;Servidor SSH;Média;Homologação;Identificador demonstrativo 0375;120;2025-10-13;2025-09-05 00:00:00
+20376;10046;Pagamentos Legado 376;Servidor SSH;Média;Homologação;Identificador demonstrativo 0376;120;2025-06-26;2025-07-23 00:00:00
+20377;10189;Analytics Principal 377;Banco de Dados;Média;Homologação;Identificador demonstrativo 0377;180;2025-03-24;2025-02-21 00:00:00
+20378;10055;Inventário Interno 378;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0378;180;2025-01-27;2025-03-24 00:00:00
+20379;10100;Inventário Principal 379;API Key;Média;Homologação;Identificador demonstrativo 0379;120;2025-08-11;2025-02-15 00:00:00
+20380;10017;Autenticação Interno 380;Servidor SSH;Crítica;Produção;Identificador demonstrativo 0380;180;2025-07-16;2025-07-25 00:00:00
+20381;10158;Documentos Legado 381;Servidor SSH;Crítica;Produção;Identificador demonstrativo 0381;180;2025-09-11;2025-08-13 00:00:00
+20382;10003;Analytics Legado 382;Banco de Dados;Alta;Produção;Identificador demonstrativo 0382;120;2025-09-19;2025-09-22 00:00:00
+20383;10179;Clientes Secundário 383;Banco de Dados;Média;Homologação;Identificador demonstrativo 0383;45;2025-01-01;2025-03-22 00:00:00
+20384;10023;Inventário Externo 384;Servidor SSH;Alta;Homologação;Identificador demonstrativo 0384;90;2025-10-28;2025-04-13 00:00:00
+20385;10133;Documentos Principal 385;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0385;60;2025-10-14;2025-10-26 00:00:00
+20386;10090;Analytics Interno 386;Servidor SSH;Alta;Produção;Identificador demonstrativo 0386;90;2025-07-26;2025-10-22 00:00:00
+20387;10002;Portal Externo 387;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0387;30;2025-09-15;2025-05-31 00:00:00
+20388;10088;Inventário Legado 388;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0388;120;2025-05-09;2025-08-15 00:00:00
+20389;10097;Inventário Secundário 389;Certificado SSL;Média;Homologação;Identificador demonstrativo 0389;180;2025-08-24;2025-10-28 00:00:00
+20390;10008;Financeiro Interno 390;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0390;45;2025-04-28;2025-06-11 00:00:00
+20391;10106;Pagamentos Legado 391;Servidor SSH;Crítica;Homologação;Identificador demonstrativo 0391;45;2025-05-28;2025-02-17 00:00:00
+20392;10103;Financeiro Legado 392;Servidor SSH;Baixa;Homologação;Identificador demonstrativo 0392;60;2025-07-01;2025-04-22 00:00:00
+20393;10147;Portal Secundário 393;Servidor SSH;Média;Produção;Identificador demonstrativo 0393;45;2025-05-04;2025-05-16 00:00:00
+20394;10053;Autenticação Secundário 394;Banco de Dados;Média;Homologação;Identificador demonstrativo 0394;45;2025-02-24;2025-03-03 00:00:00
+20395;10021;Clientes Principal 395;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0395;30;2025-09-04;2025-07-10 00:00:00
+20396;10159;Monitoramento Legado 396;Servidor SSH;Baixa;Homologação;Identificador demonstrativo 0396;45;2025-09-19;2025-05-24 00:00:00
+20397;10102;Inventário Legado 397;Banco de Dados;Crítica;Desenvolvimento;Identificador demonstrativo 0397;90;2025-09-02;2025-10-04 00:00:00
+20398;10009;Backup Secundário 398;Servidor SSH;Média;Produção;Identificador demonstrativo 0398;180;2025-09-23;2025-08-24 00:00:00
+20399;10081;Gateway Secundário 399;API Key;Alta;Produção;Identificador demonstrativo 0399;60;2025-07-05;2025-11-10 00:00:00
+20400;10067;Pagamentos Interno 400;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0400;120;2025-06-25;2025-07-07 00:00:00
+20401;10048;Backup Secundário 401;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0401;60;2025-07-25;2025-05-24 00:00:00
+20402;10116;Clientes Secundário 402;Banco de Dados;Baixa;Desenvolvimento;Identificador demonstrativo 0402;45;2025-02-21;2025-05-19 00:00:00
+20403;10061;Analytics Externo 403;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0403;45;2025-08-31;2025-01-05 00:00:00
+20404;10046;Monitoramento Secundário 404;Certificado SSL;Baixa;Desenvolvimento;Identificador demonstrativo 0404;120;2025-10-01;2025-06-11 00:00:00
+20405;10125;Relatórios Legado 405;Servidor SSH;Baixa;Produção;Identificador demonstrativo 0405;90;2025-02-20;2025-03-25 00:00:00
+20406;10016;Analytics Interno 406;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0406;30;2025-08-19;2025-06-21 00:00:00
+20407;10067;ERP Legado 407;Servidor SSH;Média;Homologação;Identificador demonstrativo 0407;60;2025-01-11;2025-07-30 00:00:00
+20408;10032;Analytics Legado 408;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0408;180;2025-10-03;2025-03-31 00:00:00
+20409;10200;ERP Interno 409;Servidor SSH;Média;Homologação;Identificador demonstrativo 0409;180;2025-08-17;2025-02-10 00:00:00
+20410;10098;Monitoramento Secundário 410;Servidor SSH;Baixa;Desenvolvimento;Identificador demonstrativo 0410;60;2025-08-04;2025-11-20 00:00:00
+20411;10157;Analytics Principal 411;Certificado SSL;Crítica;Homologação;Identificador demonstrativo 0411;45;2025-06-10;2025-06-12 00:00:00
+20412;10168;Documentos Interno 412;Servidor SSH;Média;Homologação;Identificador demonstrativo 0412;60;2025-08-16;2025-07-05 00:00:00
+20413;10192;Backup Secundário 413;Certificado SSL;Alta;Produção;Identificador demonstrativo 0413;45;2025-05-01;2025-05-09 00:00:00
+20414;10191;Autenticação Secundário 414;API Key;Alta;Produção;Identificador demonstrativo 0414;30;2025-08-31;2025-10-08 00:00:00
+20415;10014;Inventário Externo 415;API Key;Média;Produção;Identificador demonstrativo 0415;30;2025-05-15;2025-11-13 00:00:00
+20416;10040;Integração Externo 416;API Key;Alta;Produção;Identificador demonstrativo 0416;180;2025-05-26;2025-08-15 00:00:00
+20417;10161;Portal Legado 417;Banco de Dados;Média;Produção;Identificador demonstrativo 0417;30;2025-07-02;2025-06-16 00:00:00
+20418;10122;Analytics Legado 418;Certificado SSL;Baixa;Desenvolvimento;Identificador demonstrativo 0418;90;2025-03-11;2025-10-04 00:00:00
+20419;10046;Integração Legado 419;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0419;180;2025-10-01;2025-06-08 00:00:00
+20420;10089;Pagamentos Secundário 420;Certificado SSL;Média;Homologação;Identificador demonstrativo 0420;60;2025-07-07;2025-07-31 00:00:00
+20421;10067;Relatórios Principal 421;Banco de Dados;Crítica;Produção;Identificador demonstrativo 0421;60;2025-05-27;2025-08-29 00:00:00
+20422;10137;Documentos Externo 422;API Key;Baixa;Homologação;Identificador demonstrativo 0422;60;2025-01-05;2025-08-09 00:00:00
+20423;10075;Inventário Principal 423;Banco de Dados;Média;Produção;Identificador demonstrativo 0423;90;2025-10-15;2025-08-12 00:00:00
+20424;10102;Portal Externo 424;Banco de Dados;Média;Produção;Identificador demonstrativo 0424;60;2025-02-10;2025-08-05 00:00:00
+20425;10161;Pagamentos Legado 425;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0425;60;2025-05-26;2025-09-30 00:00:00
+20426;10069;Autenticação Principal 426;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0426;30;2025-11-23;2025-08-22 00:00:00
+20427;10159;Relatórios Legado 427;Certificado SSL;Média;Homologação;Identificador demonstrativo 0427;30;2025-03-19;2025-01-26 00:00:00
+20428;10137;Portal Principal 428;API Key;Alta;Produção;Identificador demonstrativo 0428;180;2025-08-13;2025-01-05 00:00:00
+20429;10060;Portal Principal 429;API Key;Média;Homologação;Identificador demonstrativo 0429;90;2025-06-09;2025-09-13 00:00:00
+20430;10096;Documentos Principal 430;Certificado SSL;Alta;Produção;Identificador demonstrativo 0430;30;2025-05-17;2025-07-20 00:00:00
+20431;10019;Portal Secundário 431;Certificado SSL;Baixa;Homologação;Identificador demonstrativo 0431;90;2025-01-07;2025-03-04 00:00:00
+20432;10197;Backup Externo 432;Banco de Dados;Alta;Produção;Identificador demonstrativo 0432;45;2025-08-24;2025-02-18 00:00:00
+20433;10134;Monitoramento Externo 433;Banco de Dados;Média;Homologação;Identificador demonstrativo 0433;60;2025-03-23;2025-11-19 00:00:00
+20434;10187;Documentos Legado 434;API Key;Média;Homologação;Identificador demonstrativo 0434;90;2025-11-23;2025-06-02 00:00:00
+20435;10051;Gateway Secundário 435;Servidor SSH;Baixa;Produção;Identificador demonstrativo 0435;180;2025-08-11;2025-06-16 00:00:00
+20436;10004;Inventário Interno 436;Banco de Dados;Média;Homologação;Identificador demonstrativo 0436;45;2025-01-05;2025-01-22 00:00:00
+20437;10149;Documentos Legado 437;Certificado SSL;Alta;Produção;Identificador demonstrativo 0437;45;2025-03-22;2025-09-13 00:00:00
+20438;10024;Inventário Principal 438;Servidor SSH;Crítica;Desenvolvimento;Identificador demonstrativo 0438;45;2025-10-02;2025-02-24 00:00:00
+20439;10033;Autenticação Interno 439;Certificado SSL;Baixa;Desenvolvimento;Identificador demonstrativo 0439;60;2025-08-13;2025-04-09 00:00:00
+20440;10006;ERP Secundário 440;Certificado SSL;Alta;Produção;Identificador demonstrativo 0440;90;2025-08-13;2025-10-14 00:00:00
+20441;10076;Autenticação Legado 441;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0441;60;2025-08-28;2025-05-21 00:00:00
+20442;10154;Financeiro Legado 442;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0442;60;2025-10-05;2025-07-07 00:00:00
+20443;10117;Inventário Legado 443;API Key;Alta;Produção;Identificador demonstrativo 0443;30;2025-11-14;2025-07-06 00:00:00
+20444;10199;ERP Principal 444;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0444;90;2025-04-08;2025-09-26 00:00:00
+20445;10175;Inventário Legado 445;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0445;60;2025-07-29;2025-11-25 00:00:00
+20446;10083;Financeiro Legado 446;API Key;Média;Produção;Identificador demonstrativo 0446;45;2025-04-02;2025-01-17 00:00:00
+20447;10052;Monitoramento Secundário 447;API Key;Crítica;Desenvolvimento;Identificador demonstrativo 0447;180;2025-07-18;2025-09-08 00:00:00
+20448;10135;Gateway Interno 448;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0448;30;2025-01-07;2025-04-17 00:00:00
+20449;10168;Analytics Principal 449;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0449;30;2025-07-04;2025-10-13 00:00:00
+20450;10191;Analytics Interno 450;Certificado SSL;Média;Produção;Identificador demonstrativo 0450;120;2025-05-17;2025-09-28 00:00:00
+20451;10011;Analytics Interno 451;API Key;Crítica;Produção;Identificador demonstrativo 0451;120;2025-02-19;2025-02-21 00:00:00
+20452;10186;Pagamentos Externo 452;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0452;180;2025-05-08;2025-10-19 00:00:00
+20453;10161;Pagamentos Legado 453;Banco de Dados;Alta;Produção;Identificador demonstrativo 0453;180;2025-10-23;2025-07-03 00:00:00
+20454;10173;Documentos Externo 454;Certificado SSL;Baixa;Produção;Identificador demonstrativo 0454;45;2025-10-09;2025-07-25 00:00:00
+20455;10130;Integração Secundário 455;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0455;90;2025-06-30;2025-06-11 00:00:00
+20456;10141;Analytics Interno 456;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0456;90;2025-06-15;2025-11-08 00:00:00
+20457;10062;Backup Legado 457;Banco de Dados;Baixa;Homologação;Identificador demonstrativo 0457;60;2025-08-20;2025-08-18 00:00:00
+20458;10102;Documentos Principal 458;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0458;30;2025-09-23;2025-03-11 00:00:00
+20459;10078;Relatórios Secundário 459;API Key;Alta;Homologação;Identificador demonstrativo 0459;30;2025-05-22;2025-10-11 00:00:00
+20460;10131;Financeiro Principal 460;Banco de Dados;Média;Produção;Identificador demonstrativo 0460;45;2025-05-16;2025-07-07 00:00:00
+20461;10150;Autenticação Interno 461;Banco de Dados;Média;Produção;Identificador demonstrativo 0461;120;2025-07-24;2025-10-19 00:00:00
+20462;10056;Documentos Interno 462;API Key;Média;Produção;Identificador demonstrativo 0462;90;2025-10-23;2025-02-18 00:00:00
+20463;10153;Gateway Legado 463;Servidor SSH;Alta;Produção;Identificador demonstrativo 0463;60;2025-06-28;2025-08-11 00:00:00
+20464;10107;Analytics Secundário 464;API Key;Média;Desenvolvimento;Identificador demonstrativo 0464;30;2025-11-21;2025-11-20 00:00:00
+20465;10098;Relatórios Legado 465;API Key;Crítica;Desenvolvimento;Identificador demonstrativo 0465;120;2025-03-18;2025-06-17 00:00:00
+20466;10129;Portal Principal 466;Banco de Dados;Média;Homologação;Identificador demonstrativo 0466;90;2025-11-01;2025-10-22 00:00:00
+20467;10130;Autenticação Externo 467;API Key;Alta;Homologação;Identificador demonstrativo 0467;45;2025-03-09;2025-06-22 00:00:00
+20468;10022;Clientes Principal 468;Certificado SSL;Média;Homologação;Identificador demonstrativo 0468;30;2025-07-24;2025-09-14 00:00:00
+20469;10112;Inventário Secundário 469;Banco de Dados;Média;Produção;Identificador demonstrativo 0469;90;2025-07-22;2025-10-20 00:00:00
+20470;10051;Autenticação Principal 470;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0470;60;2025-10-22;2025-02-15 00:00:00
+20471;10029;Backup Interno 471;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0471;60;2025-11-01;2025-01-13 00:00:00
+20472;10198;Portal Interno 472;Servidor SSH;Média;Homologação;Identificador demonstrativo 0472;120;2025-03-16;2025-08-14 00:00:00
+20473;10012;Autenticação Interno 473;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0473;30;2025-02-27;2025-01-28 00:00:00
+20474;10063;Analytics Interno 474;Banco de Dados;Crítica;Desenvolvimento;Identificador demonstrativo 0474;30;2025-06-06;2025-08-19 00:00:00
+20475;10121;ERP Secundário 475;API Key;Média;Produção;Identificador demonstrativo 0475;45;2025-10-07;2025-09-25 00:00:00
+20476;10193;Pagamentos Externo 476;Servidor SSH;Média;Produção;Identificador demonstrativo 0476;180;2025-01-10;2025-07-12 00:00:00
+20477;10150;Relatórios Secundário 477;API Key;Crítica;Produção;Identificador demonstrativo 0477;180;2025-11-13;2025-05-19 00:00:00
+20478;10014;Integração Principal 478;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0478;60;2025-07-04;2025-02-25 00:00:00
+20479;10005;Analytics Externo 479;Servidor SSH;Alta;Homologação;Identificador demonstrativo 0479;120;2025-02-20;2025-06-11 00:00:00
+20480;10125;Portal Secundário 480;API Key;Média;Homologação;Identificador demonstrativo 0480;120;2025-01-12;2025-01-21 00:00:00
+20481;10064;ERP Externo 481;Servidor SSH;Alta;Produção;Identificador demonstrativo 0481;30;2025-06-27;2025-06-30 00:00:00
+20482;10091;Autenticação Legado 482;Servidor SSH;Alta;Produção;Identificador demonstrativo 0482;180;2025-05-12;2025-07-18 00:00:00
+20483;10008;Autenticação Secundário 483;Servidor SSH;Alta;Homologação;Identificador demonstrativo 0483;180;2025-03-12;2025-02-14 00:00:00
+20484;10187;Pagamentos Legado 484;Certificado SSL;Baixa;Desenvolvimento;Identificador demonstrativo 0484;45;2025-08-02;2025-05-04 00:00:00
+20485;10147;Backup Interno 485;Banco de Dados;Baixa;Homologação;Identificador demonstrativo 0485;90;2025-10-05;2025-03-09 00:00:00
+20486;10053;Clientes Legado 486;Banco de Dados;Média;Produção;Identificador demonstrativo 0486;45;2025-06-08;2025-09-26 00:00:00
+20487;10035;Inventário Secundário 487;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0487;45;2025-06-12;2025-02-04 00:00:00
+20488;10143;Portal Interno 488;API Key;Média;Produção;Identificador demonstrativo 0488;180;2025-01-16;2025-06-13 00:00:00
+20489;10106;Relatórios Externo 489;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0489;180;2025-05-21;2025-03-19 00:00:00
+20490;10200;Financeiro Secundário 490;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0490;120;2025-05-17;2025-11-07 00:00:00
+20491;10146;Clientes Secundário 491;Banco de Dados;Alta;Produção;Identificador demonstrativo 0491;60;2025-02-10;2025-09-02 00:00:00
+20492;10035;Documentos Interno 492;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0492;90;2025-08-31;2025-03-12 00:00:00
+20493;10042;Autenticação Principal 493;Banco de Dados;Alta;Produção;Identificador demonstrativo 0493;60;2025-07-31;2025-04-24 00:00:00
+20494;10191;Inventário Secundário 494;Banco de Dados;Crítica;Homologação;Identificador demonstrativo 0494;120;2025-09-08;2025-06-16 00:00:00
+20495;10118;Backup Externo 495;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0495;180;2025-07-14;2025-06-10 00:00:00
+20496;10101;Pagamentos Principal 496;API Key;Média;Produção;Identificador demonstrativo 0496;45;2025-09-23;2025-10-03 00:00:00
+20497;10102;Pagamentos Externo 497;API Key;Média;Desenvolvimento;Identificador demonstrativo 0497;30;2025-04-08;2025-05-30 00:00:00
+20498;10113;Relatórios Interno 498;Certificado SSL;Média;Homologação;Identificador demonstrativo 0498;60;2025-11-10;2025-01-28 00:00:00
+20499;10177;Monitoramento Externo 499;Banco de Dados;Crítica;Desenvolvimento;Identificador demonstrativo 0499;30;2025-04-03;2025-10-27 00:00:00
+20500;10179;Backup Externo 500;Banco de Dados;Alta;Produção;Identificador demonstrativo 0500;45;2025-08-21;2025-10-30 00:00:00
+20501;10183;Monitoramento Principal 501;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0501;180;2025-03-25;2025-03-05 00:00:00
+20502;10024;Documentos Externo 502;API Key;Média;Produção;Identificador demonstrativo 0502;120;2025-07-16;2025-09-19 00:00:00
+20503;10157;Backup Legado 503;Banco de Dados;Alta;Produção;Identificador demonstrativo 0503;60;2025-10-17;2025-03-18 00:00:00
+20504;10042;Portal Principal 504;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0504;180;2025-08-17;2025-05-28 00:00:00
+20505;10161;Financeiro Secundário 505;Banco de Dados;Baixa;Produção;Identificador demonstrativo 0505;120;2025-05-10;2025-01-07 00:00:00
+20506;10118;Analytics Externo 506;Certificado SSL;Média;Produção;Identificador demonstrativo 0506;120;2025-09-10;2025-05-02 00:00:00
+20507;10056;Monitoramento Externo 507;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0507;120;2025-01-04;2025-05-06 00:00:00
+20508;10141;Clientes Legado 508;Servidor SSH;Média;Produção;Identificador demonstrativo 0508;30;2025-04-05;2025-03-17 00:00:00
+20509;10015;Gateway Secundário 509;Servidor SSH;Baixa;Desenvolvimento;Identificador demonstrativo 0509;120;2025-11-05;2025-06-02 00:00:00
+20510;10085;Gateway Principal 510;API Key;Alta;Produção;Identificador demonstrativo 0510;45;2025-05-26;2025-11-09 00:00:00
+20511;10170;Monitoramento Legado 511;Banco de Dados;Alta;Produção;Identificador demonstrativo 0511;30;2025-06-03;2025-06-15 00:00:00
+20512;10095;Analytics Principal 512;Certificado SSL;Média;Desenvolvimento;Identificador demonstrativo 0512;30;2025-05-30;2025-08-30 00:00:00
+20513;10035;Documentos Interno 513;API Key;Alta;Homologação;Identificador demonstrativo 0513;120;2025-04-18;2025-04-18 00:00:00
+20514;10157;Financeiro Legado 514;API Key;Média;Desenvolvimento;Identificador demonstrativo 0514;120;2025-02-14;2025-09-05 00:00:00
+20515;10186;Backup Legado 515;Servidor SSH;Média;Homologação;Identificador demonstrativo 0515;120;2025-10-22;2025-11-16 00:00:00
+20516;10091;Clientes Legado 516;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0516;180;2025-09-12;2025-09-10 00:00:00
+20517;10047;Documentos Interno 517;Banco de Dados;Baixa;Produção;Identificador demonstrativo 0517;30;2025-01-13;2025-08-27 00:00:00
+20518;10161;Documentos Secundário 518;API Key;Média;Homologação;Identificador demonstrativo 0518;90;2025-01-24;2025-06-20 00:00:00
+20519;10090;Gateway Secundário 519;Banco de Dados;Média;Homologação;Identificador demonstrativo 0519;30;2025-06-07;2025-06-03 00:00:00
+20520;10130;Inventário Principal 520;Servidor SSH;Crítica;Homologação;Identificador demonstrativo 0520;60;2025-07-22;2025-10-19 00:00:00
+20521;10158;Analytics Secundário 521;API Key;Alta;Homologação;Identificador demonstrativo 0521;180;2025-09-03;2025-08-31 00:00:00
+20522;10010;Monitoramento Secundário 522;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0522;60;2025-08-25;2025-07-31 00:00:00
+20523;10191;Analytics Legado 523;API Key;Alta;Desenvolvimento;Identificador demonstrativo 0523;180;2025-06-11;2025-10-12 00:00:00
+20524;10138;Autenticação Legado 524;API Key;Média;Homologação;Identificador demonstrativo 0524;30;2025-03-18;2025-05-24 00:00:00
+20525;10008;Backup Legado 525;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0525;120;2025-07-19;2025-04-06 00:00:00
+20526;10153;Analytics Interno 526;API Key;Média;Homologação;Identificador demonstrativo 0526;180;2025-01-17;2025-05-20 00:00:00
+20527;10106;Monitoramento Secundário 527;API Key;Alta;Homologação;Identificador demonstrativo 0527;45;2025-09-26;2025-06-04 00:00:00
+20528;10045;ERP Principal 528;API Key;Média;Produção;Identificador demonstrativo 0528;90;2025-09-17;2025-01-13 00:00:00
+20529;10124;Autenticação Interno 529;Banco de Dados;Baixa;Desenvolvimento;Identificador demonstrativo 0529;120;2025-06-08;2025-06-17 00:00:00
+20530;10037;Analytics Legado 530;API Key;Média;Produção;Identificador demonstrativo 0530;45;2025-01-19;2025-08-24 00:00:00
+20531;10100;Gateway Interno 531;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0531;120;2025-02-14;2025-06-20 00:00:00
+20532;10120;Financeiro Legado 532;API Key;Média;Desenvolvimento;Identificador demonstrativo 0532;60;2025-01-12;2025-10-23 00:00:00
+20533;10195;Integração Secundário 533;Servidor SSH;Alta;Produção;Identificador demonstrativo 0533;60;2025-05-22;2025-09-30 00:00:00
+20534;10082;Integração Principal 534;Certificado SSL;Alta;Produção;Identificador demonstrativo 0534;60;2025-02-28;2025-01-08 00:00:00
+20535;10160;Autenticação Legado 535;API Key;Alta;Homologação;Identificador demonstrativo 0535;60;2025-03-14;2025-05-26 00:00:00
+20536;10147;Portal Principal 536;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0536;120;2025-08-16;2025-01-26 00:00:00
+20537;10034;Monitoramento Principal 537;API Key;Crítica;Produção;Identificador demonstrativo 0537;30;2025-08-07;2025-07-20 00:00:00
+20538;10046;Clientes Interno 538;Certificado SSL;Alta;Produção;Identificador demonstrativo 0538;180;2025-10-01;2025-02-10 00:00:00
+20539;10194;Clientes Secundário 539;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0539;90;2025-02-19;2025-08-22 00:00:00
+20540;10080;Monitoramento Secundário 540;Certificado SSL;Baixa;Produção;Identificador demonstrativo 0540;120;2025-05-13;2025-07-06 00:00:00
+20541;10101;Documentos Interno 541;Banco de Dados;Média;Homologação;Identificador demonstrativo 0541;90;2025-09-07;2025-01-16 00:00:00
+20542;10017;Financeiro Interno 542;Certificado SSL;Média;Produção;Identificador demonstrativo 0542;60;2025-06-28;2025-11-06 00:00:00
+20543;10148;Pagamentos Principal 543;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0543;30;2025-06-16;2025-10-12 00:00:00
+20544;10167;Inventário Interno 544;API Key;Média;Homologação;Identificador demonstrativo 0544;120;2025-07-31;2025-05-03 00:00:00
+20545;10159;Pagamentos Secundário 545;Banco de Dados;Baixa;Homologação;Identificador demonstrativo 0545;30;2025-06-24;2025-04-17 00:00:00
+20546;10178;Inventário Externo 546;Certificado SSL;Média;Homologação;Identificador demonstrativo 0546;120;2025-05-01;2025-03-30 00:00:00
+20547;10170;Documentos Legado 547;API Key;Média;Produção;Identificador demonstrativo 0547;120;2025-11-02;2025-08-26 00:00:00
+20548;10084;Analytics Externo 548;API Key;Alta;Homologação;Identificador demonstrativo 0548;30;2025-11-03;2025-02-25 00:00:00
+20549;10176;ERP Externo 549;Certificado SSL;Média;Produção;Identificador demonstrativo 0549;30;2025-04-22;2025-03-13 00:00:00
+20550;10149;Inventário Secundário 550;API Key;Média;Homologação;Identificador demonstrativo 0550;120;2025-05-30;2025-07-19 00:00:00
+20551;10158;Autenticação Secundário 551;Certificado SSL;Média;Homologação;Identificador demonstrativo 0551;60;2025-10-19;2025-06-05 00:00:00
+20552;10112;Financeiro Legado 552;Servidor SSH;Crítica;Desenvolvimento;Identificador demonstrativo 0552;90;2025-03-07;2025-05-31 00:00:00
+20553;10016;Pagamentos Principal 553;Servidor SSH;Crítica;Desenvolvimento;Identificador demonstrativo 0553;60;2025-02-26;2025-05-25 00:00:00
+20554;10008;Backup Legado 554;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0554;180;2025-07-15;2025-07-27 00:00:00
+20555;10098;Pagamentos Secundário 555;Certificado SSL;Média;Homologação;Identificador demonstrativo 0555;45;2025-04-07;2025-10-12 00:00:00
+20556;10099;Analytics Externo 556;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0556;45;2025-03-10;2025-01-06 00:00:00
+20557;10019;Portal Externo 557;API Key;Média;Produção;Identificador demonstrativo 0557;30;2025-03-12;2025-11-25 00:00:00
+20558;10107;Inventário Legado 558;Certificado SSL;Baixa;Desenvolvimento;Identificador demonstrativo 0558;45;2025-08-21;2025-09-18 00:00:00
+20559;10109;Backup Interno 559;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0559;120;2025-01-04;2025-10-23 00:00:00
+20560;10128;Documentos Legado 560;Banco de Dados;Alta;Desenvolvimento;Identificador demonstrativo 0560;120;2025-07-07;2025-01-18 00:00:00
+20561;10010;Documentos Interno 561;Certificado SSL;Crítica;Homologação;Identificador demonstrativo 0561;180;2025-02-10;2025-03-14 00:00:00
+20562;10187;Monitoramento Legado 562;Servidor SSH;Crítica;Desenvolvimento;Identificador demonstrativo 0562;30;2025-05-06;2025-08-30 00:00:00
+20563;10162;Integração Legado 563;API Key;Média;Homologação;Identificador demonstrativo 0563;120;2025-01-28;2025-06-25 00:00:00
+20564;10137;Monitoramento Externo 564;API Key;Média;Homologação;Identificador demonstrativo 0564;120;2025-06-19;2025-08-04 00:00:00
+20565;10091;Relatórios Secundário 565;Servidor SSH;Crítica;Desenvolvimento;Identificador demonstrativo 0565;180;2025-06-05;2025-10-16 00:00:00
+20566;10067;Integração Externo 566;API Key;Média;Desenvolvimento;Identificador demonstrativo 0566;30;2025-05-30;2025-11-16 00:00:00
+20567;10007;Monitoramento Principal 567;Servidor SSH;Crítica;Produção;Identificador demonstrativo 0567;60;2025-05-10;2025-03-09 00:00:00
+20568;10158;Relatórios Interno 568;Servidor SSH;Crítica;Produção;Identificador demonstrativo 0568;120;2025-03-31;2025-10-30 00:00:00
+20569;10190;Integração Externo 569;Banco de Dados;Alta;Produção;Identificador demonstrativo 0569;60;2025-05-01;2025-09-06 00:00:00
+20570;10047;ERP Principal 570;API Key;Baixa;Desenvolvimento;Identificador demonstrativo 0570;45;2025-09-11;2025-07-31 00:00:00
+20571;10198;Autenticação Externo 571;Certificado SSL;Média;Produção;Identificador demonstrativo 0571;45;2025-10-23;2025-06-26 00:00:00
+20572;10014;Inventário Principal 572;Servidor SSH;Crítica;Homologação;Identificador demonstrativo 0572;90;2025-09-01;2025-06-04 00:00:00
+20573;10122;Backup Externo 573;Banco de Dados;Média;Produção;Identificador demonstrativo 0573;120;2025-08-11;2025-01-07 00:00:00
+20574;10074;Backup Interno 574;Certificado SSL;Baixa;Desenvolvimento;Identificador demonstrativo 0574;30;2025-02-19;2025-09-30 00:00:00
+20575;10164;Analytics Externo 575;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0575;60;2025-06-21;2025-05-19 00:00:00
+20576;10069;Relatórios Legado 576;API Key;Alta;Desenvolvimento;Identificador demonstrativo 0576;180;2025-05-04;2025-10-29 00:00:00
+20577;10198;Pagamentos Interno 577;Banco de Dados;Média;Produção;Identificador demonstrativo 0577;60;2025-10-08;2025-01-06 00:00:00
+20578;10173;Analytics Principal 578;API Key;Crítica;Produção;Identificador demonstrativo 0578;120;2025-02-23;2025-08-17 00:00:00
+20579;10090;Documentos Interno 579;Banco de Dados;Alta;Produção;Identificador demonstrativo 0579;30;2025-11-14;2025-02-17 00:00:00
+20580;10015;Clientes Principal 580;Banco de Dados;Média;Produção;Identificador demonstrativo 0580;30;2025-11-06;2025-03-08 00:00:00
+20581;10097;Financeiro Secundário 581;Banco de Dados;Alta;Homologação;Identificador demonstrativo 0581;180;2025-02-08;2025-11-24 00:00:00
+20582;10117;Inventário Externo 582;Servidor SSH;Média;Desenvolvimento;Identificador demonstrativo 0582;60;2025-05-12;2025-03-24 00:00:00
+20583;10200;Relatórios Principal 583;API Key;Alta;Homologação;Identificador demonstrativo 0583;30;2025-05-13;2025-05-16 00:00:00
+20584;10046;Financeiro Externo 584;Certificado SSL;Baixa;Produção;Identificador demonstrativo 0584;120;2025-07-21;2025-04-02 00:00:00
+20585;10166;Financeiro Secundário 585;Certificado SSL;Média;Homologação;Identificador demonstrativo 0585;45;2025-11-11;2025-11-26 00:00:00
+20586;10028;Documentos Interno 586;Certificado SSL;Crítica;Produção;Identificador demonstrativo 0586;30;2025-10-20;2025-05-09 00:00:00
+20587;10199;Gateway Externo 587;Certificado SSL;Crítica;Desenvolvimento;Identificador demonstrativo 0587;30;2025-01-20;2025-07-19 00:00:00
+20588;10069;Documentos Interno 588;Banco de Dados;Baixa;Desenvolvimento;Identificador demonstrativo 0588;30;2025-09-21;2025-09-09 00:00:00
+20589;10123;Backup Principal 589;Certificado SSL;Média;Produção;Identificador demonstrativo 0589;90;2025-09-04;2025-03-04 00:00:00
+20590;10146;ERP Interno 590;Servidor SSH;Alta;Desenvolvimento;Identificador demonstrativo 0590;180;2025-02-16;2025-07-07 00:00:00
+20591;10137;Financeiro Externo 591;Servidor SSH;Média;Homologação;Identificador demonstrativo 0591;180;2025-04-14;2025-04-01 00:00:00
+20592;10142;Backup Secundário 592;API Key;Alta;Homologação;Identificador demonstrativo 0592;30;2025-11-19;2025-07-03 00:00:00
+20593;10125;Integração Externo 593;API Key;Média;Produção;Identificador demonstrativo 0593;30;2025-04-09;2025-01-13 00:00:00
+20594;10185;Monitoramento Externo 594;Banco de Dados;Crítica;Desenvolvimento;Identificador demonstrativo 0594;180;2025-06-07;2025-09-13 00:00:00
+20595;10137;Gateway Principal 595;Certificado SSL;Alta;Homologação;Identificador demonstrativo 0595;180;2025-01-22;2025-07-27 00:00:00
+20596;10031;Inventário Legado 596;Banco de Dados;Média;Desenvolvimento;Identificador demonstrativo 0596;120;2025-03-18;2025-10-24 00:00:00
+20597;10060;Gateway Secundário 597;API Key;Média;Produção;Identificador demonstrativo 0597;90;2025-11-13;2025-01-24 00:00:00
+20598;10063;Gateway Secundário 598;Banco de Dados;Média;Homologação;Identificador demonstrativo 0598;30;2025-08-22;2025-11-09 00:00:00
+20599;10044;Analytics Principal 599;API Key;Crítica;Desenvolvimento;Identificador demonstrativo 0599;120;2025-04-23;2025-02-02 00:00:00
+20600;10052;ERP Externo 600;Certificado SSL;Alta;Desenvolvimento;Identificador demonstrativo 0600;120;2025-10-07;2025-03-12 00:00:00
